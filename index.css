@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  .font-display-en {
+    font-family: "Plus Jakarta Sans", "Cairo", sans-serif;
+  }
+
+  .font-lalezar {
+    font-family: "Lalezar", "Cairo", sans-serif;
+  }
+
+  .font-kaushan {
+    font-family: "Kaushan Script", cursive;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
