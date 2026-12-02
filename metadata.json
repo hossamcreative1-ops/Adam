@@ -1,0 +1,6 @@
+{
+  "name": "Hossam Creative Life OS",
+  "description": "نظام العمل الشخصي والإبداعي المتكامل لحسام عبد الجواد — خطة 30 يوم، إدارة العملاء وعروض الأسعار، الهوية البصرية، مختبر الخطوط والـ SFX الأوفلاين، ومساعد الذكاء الاصطناعي.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
